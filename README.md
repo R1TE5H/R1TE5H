@@ -1,52 +1,105 @@
-# Ritesh Persaud 👋
+<h1 align="center">Hey, I'm Ritesh 👋</h1>
 
-🚀 **Software Engineer & Tech Lead @ Vertex Inc** | 📊 **FinTech Master's Candidate**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=3FB950&center=true&vCenter=true&width=620&height=40&lines=Software+engineer+%26+tech+lead+%40+Vertex+Inc;Master+in+FinTech+%40+IE+University;Building+AI+agents+that+have+to+show+their+work;Where+money%2C+data+and+machines+meet" alt="Software engineer and tech lead at Vertex Inc · Master in FinTech at IE University · Building AI agents that have to show their work" />
+</p>
 
-I design and build autonomous tool integrations, secure workflow infrastructure, and high-throughput enterprise architectures. My focus lies at the intersection of robust backend frameworks, relational databases, and developer toolchain optimization.
+<p align="center">
+  I build software where <b>money, data and machines</b> meet.<br/>
+  By day, payroll tax systems at <b>Vertex Inc</b>. By night, a <b>Master in FinTech</b> at IE University,<br/>
+  plus whatever I'm taking apart that week.
+</p>
 
----
+```text
+$RTEH  ▼ CI 30m→19m  ▼ test runs 14m→5m  ▲ ~1,000 Jest tests  ● 80–90% coverage  ▲ AWS + Azure
+```
 
-## 🛠 Active Focus
-
-- 🎓 **Master in FinTech** — Advancing financial technology frameworks at IE School of Sciences and Technology.
-- 🤖 **AI-Native Engineering** — Architecting custom plugins and workflows (Claude Code / custom agents) to compress release cycles.
-- 💾 **Enterprise Data Systems** — Tuning relational workflows, automated schema validation, and zero-downtime database pipelines.
-
----
-
-## 🔬 Core Interests & Technical Domains
-
-### 🪙 Blockchain & Decentralized Economies
-- **Architecting Ledger Frameworks** — Deeply interested in the cryptographic foundations and protocol mechanics of distributed networks, having built localized blockchain architectures utilizing Object-Oriented principles.
-- **Smart Contracts & Execution** — Fascinated by decentralized trust environments, autonomous web3 transactions, and state-machine integrity across active distributed nodes.
-- **FinTech Innovation** — Exploring how programmatic sovereign networks intersect with institutional asset settlement, smart treasury management, and real-world asset (RWA) tokenization.
-
-### 🧠 Artificial Intelligence & Machine Learning
-- **Financial Predictive Engines** — Experienced in engineering custom quantitative pipelines using time-series models to analyze volatile market movements and asset trends.
-- **Agentic Infrastructure Optimization** — Researching how multi-agent language models and custom workflows can safely optimize development velocity within heavily regulated industries.
-- **Data Pipelines** — Focused on high-volume data ingestion architectures that cleanly pipe raw signals into actionable, machine-learning-ready insight arrays.
+> **About the quiet contribution graph:** most of my commits live in Vertex's private repos, so my green squares are a bit shy. Here's what they'd show you.
 
 ---
 
-## 💻 Tech Stack
+## 🤖 The thing I'm proudest of
 
-### ⚙ Backend, Databases & Cloud
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
+**An AI pipeline that has to show its work.**
 
-### 🌐 Frontend Frameworks
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+I like shipping code with AI agents. I don't like trusting them blindly. So I built a six-phase Claude Code pipeline that takes a Jira ticket all the way to open pull requests, and leaves the paper trail on the ticket.
 
-### 🔤 Core Languages
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+```mermaid
+flowchart LR
+    T(["📋 Jira ticket"]) --> I["/intake<br/>a goal you could prove wrong"]
+    I --> A["/analysis<br/>what exists, cited file:line"]
+    A --> D["/design<br/>test strategy first, then the plan"]
+    D --> TA["🧪 tests agent<br/>sees only the strategy"]
+    D --> CA["⚙️ code agent<br/>sees only the plan"]
+    TA --> V["/verify<br/>every criterion mapped to a test"]
+    CA --> V
+    V --> DL["/deliver<br/>PRs opened, never merged"]
+    DL --> PR(["🔀 pull requests"])
+```
 
-### ☁ Cloud Infrastructure
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+Three ideas make it work:
 
-### 🤖 Testing, Intelligence & CI/CD
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e)
+- **Tests are written blind.** One agent writes the tests from the test strategy and never sees the plan. Another writes the code from the plan and never sees the strategy. Neither can quietly bend itself to fit the other.
+- **The guardrails live in the harness, not the prompt.** Hooks block pushes to protected branches, every merge, and secrets in files. An agent can't talk its way past them.
+- **It's honest about what green means.** Every run says what it proved and what it didn't, including that a passing test isn't automatically a useful one.
 
 ---
 
-## 🌐 Let's Connect
+## 📜 `git log --oneline --author="Ritesh"`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ritesh-persaud-6688562aa/) 
+```text
+a7f3c21 (HEAD -> main) feat(cloud): managed DB on AWS, Octopus Deploy releases, Azure VMs
+9e1b4d0 feat(ai): six-phase Claude Code pipeline, from Jira ticket to pull request
+c0ffee1 feat(life): start a Master in FinTech at IE University
+4c8a2f7 feat(api): XML payloads next to JSON
+b21d9e3 feat(data): batch import that rolls everything back if a single case fails
+5c4e3a1 feat(db): schema diff tool that writes its own migration script
+e5f0a19 perf(ci): automation tests 14 min → 5 min
+3d7c6b2 perf(ci): PR pipeline tests 30 min → 19 min
+8a4e1f5 test(ui): ~1,000 Jest tests at 80–90% coverage
+1f9b3c8 feat(career): join Vertex Inc
+   ⋮
+```
+
+---
+
+## 🧪 Side quests
+
+| | Project | What it is |
+|---|---|---|
+| 🌬️ | [zephyr-wind-turbine](https://github.com/R1TE5H/zephyr-wind-turbine) | An Arduino wind turbine with sensors streaming to a live Next.js dashboard |
+| 💸 | [smd-app](https://github.com/R1TE5H/smd-app) | My own finance ledger: CLI, FastAPI and SQLite, with tests |
+| ⛓️ | [blockchain-explorer](https://github.com/R1TE5H/blockchain-explorer) | Browsing the XRP Ledger through its public APIs |
+| 📈 | [ML_Projects](https://github.com/R1TE5H/ML_Projects) | Time-series models for S&P 500 and Bitcoin |
+| 🧱 | [mini-blockchain](https://github.com/R1TE5H/mini-blockchain) | A blockchain built from scratch to see how one really works |
+
+**On the drawing board** 🛠️
+
+- A local AI running on my own machine, to act as an engineering partner
+- A tech-news radar for breakthroughs, patents, cyber alerts and acquisitions
+
+---
+
+## 🔭 Rabbit holes
+
+FinTech and tokenization · blockchains · AI agents in regulated industries · robotics · semiconductors
+
+---
+
+## 🧰 Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,python,fastapi,ts,react,nextjs,nodejs,mongodb,sqlite,aws,azure,docker,githubactions,maven,jest,cypress,pytorch,sklearn,arduino,git,linux&perline=12" alt="Java, Spring, Hibernate, PostgreSQL, Python, FastAPI, TypeScript, React, Next.js, Node.js, MongoDB, SQLite, AWS, Azure, Docker, GitHub Actions, Maven, Jest, Cypress, PyTorch, scikit-learn, Arduino, Git, Linux" />
+</p>
+
+<p align="center"><sub>Plus Argo CD, Octopus Deploy, JFrog Artifactory, Snyk and a lot of Claude Code.</sub></p>
+
+---
+
+## 👋 Say hi
+
+Ask me about making CI faster, AI agents with guardrails, or what a green test run actually proves.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/ritesh-persaud-6688562aa/)
+
+<p align="center"><sub>No pull requests were auto-merged in the making of this README.</sub></p>
