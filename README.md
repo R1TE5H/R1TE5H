@@ -88,11 +88,18 @@ FinTech and tokenization · blockchains · AI agents in regulated industries · 
 
 ## 🧰 Toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,python,fastapi,ts,react,nextjs,nodejs,mongodb,sqlite,aws,azure,docker,githubactions,maven,jest,cypress,pytorch,sklearn,arduino,git,linux&perline=12" alt="Java, Spring, Hibernate, PostgreSQL, Python, FastAPI, TypeScript, React, Next.js, Node.js, MongoDB, SQLite, AWS, Azure, Docker, GitHub Actions, Maven, Jest, Cypress, PyTorch, scikit-learn, Arduino, Git, Linux" />
-</p>
-
-<p align="center"><sub>Plus Argo CD, Octopus Deploy, JFrog Artifactory, Snyk and a lot of Claude Code.</sub></p>
+```yaml
+# ~/toolbox.yml: what I actually reach for
+backend:   [Java, Spring Boot, Hibernate, Python, FastAPI, Node.js]
+data:      [PostgreSQL, MongoDB, SQLite]
+frontend:  [TypeScript, React, Next.js, React Native]
+cloud:     [AWS, Azure, Docker]
+ship_it:   [GitHub Actions, Argo CD, Octopus Deploy, JFrog Artifactory, Maven, Snyk]
+test_it:   [Jest, Cypress, pytest]
+ml:        [PyTorch, scikit-learn, Jupyter]
+hardware:  [Arduino]
+ai:        [Claude Code]   # with guardrails, see above
+```
 
 ---
 
